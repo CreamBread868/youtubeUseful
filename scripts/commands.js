@@ -32,7 +32,6 @@ const commandList = {
                 rotation: rot
             });
 
-            player.sendMessage(`§a現在位置と方向を保存しました！ (${Math.floor(loc.x)}, ${Math.floor(loc.y)}, ${Math.floor(loc.z)})`);
         }
     },
     "loadlocation": {
@@ -51,7 +50,6 @@ const commandList = {
                 dimension: data.dimension,
                 rotation: data.rotation
             });
-            player.sendMessage(`§a保存された位置にテレポートしました！`);
         }
     },
     "chatclear": {
